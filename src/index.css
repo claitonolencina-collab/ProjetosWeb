@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bordo: #8B1D1D;
+  --color-creme: #F9F6F0;
+  --color-textoEscuro: #333333;
+}
+
+body {
+  background-color: var(--color-creme);
+  margin: 0;
+  padding: 0;
+}
